@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#143225" />
+  <!-- Outer geometric Triangle -->
+  <path d="M32 10L54 50H10L32 10Z" stroke="#E8DFD1" stroke-width="2.5" stroke-linejoin="round" />
+  <!-- Terraced landscape strata inside triangle -->
+  <path d="M32 18L42.5 37H21.5L32 18Z" fill="#2D6A4F" />
+  <!-- Sun / Amber earth accent -->
+  <circle cx="32" cy="28.5" r="4" fill="#E07A2E" />
+  <!-- Ground / Stone strata -->
+  <path d="M18.5 41.5H45.5L49 48H15L18.5 41.5Z" fill="#D4A373" />
+  <!-- Precision horizon line -->
+  <path d="M14 50H50" stroke="#E07A2E" stroke-width="2" stroke-linecap="round" />
+</svg>
